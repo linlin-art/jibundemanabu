@@ -1,6 +1,7 @@
 ---
 layout: default
 title: 'Welcome！'
+permalink: /
 ---
 
 <section aria-labelledby="welcome-heading">

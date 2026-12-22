@@ -12,3 +12,4 @@ timezone: Asia/Tokyo
 
 plugins:
   - jekyll-sitemap
+  - jekyll-redirect-from
