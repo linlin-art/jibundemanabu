@@ -17,12 +17,29 @@ redirect_from:
 .archive-list a { text-underline-offset: .2em; }
 .archive-sort { margin: 20px 0; font-size: .9em; }
 .archive-sort select { margin-left: 8px; padding: 7px 12px; border: 1px solid #cbd2df; border-radius: 5px; background: #fff; color: #252733; font: inherit; }
+
+.archive-topics { margin: 0 0 22px; background: #fffdf4; border: 1px solid #e5d9a5; border-radius: 8px; }
+.archive-topics > summary { display: flex; align-items: center; gap: 12px; padding: 15px 14px; cursor: pointer; list-style: none; color: #333; }
+.archive-topics > summary::-webkit-details-marker { display: none; }
+.archive-topics > summary::marker { content: ""; }
+.archive-topic-icon { flex: 0 0 25px; width: 25px; height: 25px; color: #8d7229; }
+.archive-topic-label { flex: 1; min-width: 0; line-height: 1.5; }
+.archive-topic-label strong { display: block; font-size: 1em; }
+.archive-topic-label small { display: block; color: #666; font-size: .78em; margin-top: 3px; }
+.archive-topic-chevron { flex: 0 0 18px; width: 18px; height: 18px; color: #8d7229; }
+.archive-topics[open] .archive-topic-chevron { transform: rotate(180deg); }
+.archive-topics > ul { margin: 0 14px 14px; padding: 12px 0 0 1.3em; border-top: 1px solid #e5d9a5; }
+.archive-topics > ul li { padding: 5px 0; }
 </style>
 <article>
 <h1>これまでの記事</h1>
-<details class="archive-topics" style="margin: 0 0 22px; padding: 12px 16px; background: #f4f5f8; border: 1px solid #e1e5ed; border-radius: 5px;">
-<summary style="cursor:pointer; color:#293fa3;">カテゴリー別の記事一覧</summary>
-<ul style="margin:10px 0 0; padding-left:1.3em;">
+<details class="archive-topics">
+<summary>
+<svg class="archive-topic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 19V5a2 2 0 0 1 2-2h4l3 3h7a2 2 0 0 1 2 2v2M3 19l3-8h16l-3 8H3Z"/></svg>
+<span class="archive-topic-label"><strong>カテゴリーから記事を探す</strong><small>学習方法・HSK対策・中国ドラマなど</small></span>
+<svg class="archive-topic-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+</summary>
+<ul>
 <li><a href="{{ '/study-method/' | relative_url }}"> 独学でも確実に身に付く勉強法</a></li>
 <li><a href="{{ '/hsk/' | relative_url }}"> HSK受験対策</a></li>
 <li><a href="{{ '/hsk6-study/' | relative_url }}"> HSK6級受験までの勉強ブログ</a></li>
